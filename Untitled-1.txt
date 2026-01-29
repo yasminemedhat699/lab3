@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yasmin Medhat Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="text-center py-5">
+    <h1 class="fw-bold">ياسمين مدحت</h1>
+    <p class="mt-2">Front-End Developer</p>
+</header>
+
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center" id="nav">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="#home">الرئيسية</a></li>
+                <li class="nav-item"><a class="nav-link" href="#gallery">الأعمال</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">نبذة عني</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container my-5">
+    <div class="row g-4">
+
+        <aside class="col-lg-3">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="mb-3">المشاريع</h5>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">E-Commerce Website</li>
+                        <li class="list-group-item">Library Management System</li>
+                        <li class="list-group-item">Personal Portfolio</li>
+                        <li class="list-group-item">Restaurant Website</li>
+                        <li class="list-group-item">Service Platform</li>
+                    </ul>
+                </div>
+            </div>
+        </aside>
+
+        <main class="col-lg-9">
+
+            <section id="home" class="card mb-4">
+                <div class="card-body">
+                    <h2>مرحبًا</h2>
+                    <p>
+                        هذا الموقع يعرض نماذج من أعمالي ومهاراتي في تصميم وتطوير واجهات الويب باستخدام HTML و CSS و Bootstrap.
+                    </p>
+                </div>
+            </section>
+
+            <section id="gallery" class="card mb-4">
+                <div class="card-body">
+                    <h2 class="mb-3">نماذج من الأعمال</h2>
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <img class="img-fluid" src="https://t3.ftcdn.net/jpg/05/31/71/02/360_F_531710260_ByieqNe7Ut6QBHgIR7xgdsxH7gICrHr1.jpg">
+                        </div>
+                        <div class="col-md-4">
+                            <img class="img-fluid" src="https://t3.ftcdn.net/jpg/02/92/88/72/360_F_292887204_2wH041phSQo70eqaE9GRqFvn5MmQ4B8w.jpg">
+                        </div>
+                        <div class="col-md-4">
+                            <img class="img-fluid" src="https://t3.ftcdn.net/jpg/03/18/60/62/360_F_318606217_Hk8jo2MVoI33SQOkYrfOF929J7JgIP0P.jpg">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="card">
+                <div class="card-body">
+                    <h2>نبذة عني</h2>
+                    <p>
+                        مطورة واجهات أمامية مهتمة ببناء واجهات مستخدم عصرية وسهلة الاستخدام.
+                        أركز على كتابة كود منظم، وتجربة مستخدم جيدة، وتصميم متجاوب مع جميع الشاشات.
+                    </p>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+</div>
+
+<footer class="text-center py-4">
+    © 2025 Yasmin Medhat — Front-End Portfolio
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
